@@ -1,0 +1,4 @@
+.godot/
+*.pyc
+__pycache__/
+.env
